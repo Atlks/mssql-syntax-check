@@ -1,0 +1,18 @@
+{
+  "name": "mssql-syntax-check",
+  "version": "1.0.0",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "check": "bun run src/cli.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@saralsql/tsql-parser": "^0.4.7"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.5",
+    "typescript": "5.9.3"
+  }
+}
